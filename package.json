@@ -30,6 +30,8 @@
     "@biomejs/biome": "2.5.15"
   },
   "overrides": {
-    "@puppeteer/browsers": "3.2.3"
+    "puppeteer": "25.17.0",
+    "glob": "14.0.6",
+    "minimatch": "11.0.8"
   }
 }
