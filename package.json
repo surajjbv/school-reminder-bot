@@ -32,6 +32,7 @@
   "overrides": {
     "puppeteer": "25.17.0",
     "glob": "14.0.6",
-    "minimatch": "11.0.8"
+    "minimatch": "11.0.10",
+    "unzipper": "0.12.5"
   }
 }
