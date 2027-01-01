@@ -27,7 +27,7 @@
     "skipDownload": true
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8"
+    "@biomejs/biome": "2.6.11"
   },
   "overrides": {
     "puppeteer": "25.17.0",
